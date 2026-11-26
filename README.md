@@ -6,20 +6,40 @@
 
 Hola jeje
 
-Chambea, jala
-Cabrón, ya no te quedan balas
-Chambea, jala
-Cabrón, ya no te quedan balas
-Yo siempre picheo, enrolo otra vez
-Yo siempre picheo, enrolo otra vez
-Yo siempre picheo, enrolo otra vez
-Yo siempre picheo
+De lunes a domingo voy todo viciado
+La antorcha prendida, luz por todos los lados
+Picando y picando y yo no te he encontrado
+Las manecillas giran, ya hay zombies sonando
 
-Dímelo, parcero, siempre con la Z y no somos salseros
-Ya Susan soltero, dijo que de balas va a haber aguacero
-Gusanos como tú yo no los tolero
-Cabrón tú eres chota tú eres reportero (yeh, yeh)
-Yo no soy Don Omar, pero soy bandolero
-Por eso solo creo en Dios (amén) y en mi 4-0 (prrr)
-Picante picante como un habanero
-Si tú tienes la llave yo tengo el llavero
+Bajándome la vida y no voy ni armado
+Bebiéndome la leche a sorbos y a tragos
+Te vi así de frente, qué tremendo impacto
+Pa' picarte un poquito, dime
+
+Si hay que ser minero
+Romper el pico en el hierro
+No importa el creeper que venga
+Pa' que sepas que te quiero
+Como un buen minero
+Me juego la vida por ti
+
+Si hay que ser minero
+Romper el pico en el hierro
+No importa el creeper que venga
+Pa' que sepas que te quiero
+Como un buen minero
+Me juego la vida por ti
+
+Y te cuentan que ya me vieron
+Solitario en la habitación
+Que ya no duermo y desvarío
+Que a las gallinas no les doy amor
+¿Y tú por dónde estás?
+Que la presión me va a matar
+Te picaré, vuelve conmigo
+
+Y qué tú no sabes que yo te necesito
+Como el horno al coal
+Diamante, si yo te encuentro, yo te pico to'a
+Te vi así de frente y qué tremendo impacto
+Pa' picarte un poquito, dime
